@@ -1,20 +1,20 @@
 {
-  "name": "humiolib",
-  "package": "humiolib",
-  "version": "1.0.0",
-  "title": "مكتبة humiolib — مكتبة humiolib للغة APL للغة APL",
-  "description": "مكتبة humiolib للغة APL. كلمات عربية للغة APL تلف حزمة humiolib.",
-  "entry": "humiolib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "humiolib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "humiolib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-humiolib"
+ "name": "humiolib",
+ "package": "humiolib",
+ "version": "1.0.0",
+ "title": "مكتبة humiolib للغة APL",
+ "description": "مكتبة humiolib للغة APL. كلمات عربية للغة APL تلف حزمة humiolib.",
+ "entry": "humiolib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "humiolib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "humiolib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-humiolib"
 }
