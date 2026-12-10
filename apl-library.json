@@ -3,7 +3,7 @@
  "package": "humiolib",
  "version": "1.0.0",
  "title": "مكتبة humiolib للغة APL",
- "description": "مكتبة humiolib للغة APL. كلمات عربية للغة APL تلف حزمة humiolib.",
+ "description": "إرسال السجلات والاستعلام منها في Humio بأسماء عربية: الاستيعاب ومهام الاستعلام.",
  "entry": "humiolib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
